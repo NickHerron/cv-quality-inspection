@@ -1,0 +1,233 @@
+{
+  "name": "DAGM 2007 Class 1 subset",
+  "dataset": "Weakly Supervised Learning for Industrial Optical Inspection (DAGM 2007)",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://zenodo.org/records/12750201",
+  "citation": "Wieler, Matthias; Hahn, Tobias; Hamprecht, Fred A. Weakly Supervised Learning for Industrial Optical Inspection. DAGM 2007.",
+  "subset_rule": "Class 1 only. Three Train images for reference/tuning context and ten Test images held out for evaluation. The full 2.9 GB corpus is not committed.",
+  "samples": [
+    {
+      "id": "dagm-c1-train-0576",
+      "filename": "dagm-c1-train-0576.png",
+      "mask": null,
+      "title": "DAGM Class 1 Train 0576.PNG",
+      "role": "reference",
+      "split": "train",
+      "source_split": "Train",
+      "source_file": "0576.PNG",
+      "expected_disposition": "accept",
+      "expected_categories": [],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-train-0577",
+      "filename": "dagm-c1-train-0577.png",
+      "mask": null,
+      "title": "DAGM Class 1 Train 0577.PNG",
+      "role": "acceptable",
+      "split": "train",
+      "source_split": "Train",
+      "source_file": "0577.PNG",
+      "expected_disposition": "accept",
+      "expected_categories": [],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-train-0595",
+      "filename": "dagm-c1-train-0595.png",
+      "mask": "dagm-c1-train-0595.png",
+      "title": "DAGM Class 1 Train 0595.PNG",
+      "role": "defective",
+      "split": "train",
+      "source_split": "Train",
+      "source_file": "0595.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0001",
+      "filename": "dagm-c1-test-0001.png",
+      "mask": null,
+      "title": "DAGM Class 1 Test 0001.PNG",
+      "role": "acceptable",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0001.PNG",
+      "expected_disposition": "accept",
+      "expected_categories": [],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0003",
+      "filename": "dagm-c1-test-0003.png",
+      "mask": null,
+      "title": "DAGM Class 1 Test 0003.PNG",
+      "role": "acceptable",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0003.PNG",
+      "expected_disposition": "accept",
+      "expected_categories": [],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0004",
+      "filename": "dagm-c1-test-0004.png",
+      "mask": null,
+      "title": "DAGM Class 1 Test 0004.PNG",
+      "role": "acceptable",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0004.PNG",
+      "expected_disposition": "accept",
+      "expected_categories": [],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0005",
+      "filename": "dagm-c1-test-0005.png",
+      "mask": null,
+      "title": "DAGM Class 1 Test 0005.PNG",
+      "role": "acceptable",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0005.PNG",
+      "expected_disposition": "accept",
+      "expected_categories": [],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0002",
+      "filename": "dagm-c1-test-0002.png",
+      "mask": "dagm-c1-test-0002.png",
+      "title": "DAGM Class 1 Test 0002.PNG",
+      "role": "defective",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0002.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0010",
+      "filename": "dagm-c1-test-0010.png",
+      "mask": "dagm-c1-test-0010.png",
+      "title": "DAGM Class 1 Test 0010.PNG",
+      "role": "defective",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0010.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0021",
+      "filename": "dagm-c1-test-0021.png",
+      "mask": "dagm-c1-test-0021.png",
+      "title": "DAGM Class 1 Test 0021.PNG",
+      "role": "defective",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0021.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0027",
+      "filename": "dagm-c1-test-0027.png",
+      "mask": "dagm-c1-test-0027.png",
+      "title": "DAGM Class 1 Test 0027.PNG",
+      "role": "defective",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0027.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0082",
+      "filename": "dagm-c1-test-0082.png",
+      "mask": "dagm-c1-test-0082.png",
+      "title": "DAGM Class 1 Test 0082.PNG",
+      "role": "defective",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0082.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "dagm-c1-test-0188",
+      "filename": "dagm-c1-test-0188.png",
+      "mask": "dagm-c1-test-0188.png",
+      "title": "DAGM Class 1 Test 0188.PNG",
+      "role": "defective",
+      "split": "holdout",
+      "source_split": "Test",
+      "source_file": "0188.PNG",
+      "expected_disposition": "reject",
+      "expected_categories": [
+        "surface_anomaly"
+      ],
+      "width": 512,
+      "height": 512,
+      "family": "dagm-class1",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
