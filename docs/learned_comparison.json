@@ -1,0 +1,26 @@
+{
+  "available": true,
+  "dataset": "DAGM 2007 Class 1",
+  "license": "CC-BY-4.0",
+  "train_split": "Train",
+  "held_out_split": "Test",
+  "train_images": 575,
+  "held_out_images": 575,
+  "learned_model": "StandardScaler + LogisticRegression on nine classical texture statistics",
+  "learned_task": "image-level defective vs normal",
+  "classical": {
+    "accuracy": 0.1843,
+    "f1": 0.2222,
+    "mean_defect_iou": 0.0392,
+    "produces_overlay": true
+  },
+  "learned": {
+    "accuracy": 0.633,
+    "f1": 0.2437,
+    "produces_overlay": false
+  },
+  "clearly_beats_classical_inspection": false,
+  "shipped_system": "classical",
+  "decision": "Ship the classical inspector. The learned image-level model improved held-out accuracy on DAGM Class 1, but F1 did not clear a +0.10 margin and the model does not produce defect overlays. A patch-level logistic mask was also too weak to replace classical region highlighting.",
+  "experimental_label": "Experimental detection. This prototype is not a production inspection system."
+}
